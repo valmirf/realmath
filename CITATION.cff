@@ -1,0 +1,80 @@
+cff-version: 1.2.0
+title: "RealMath: Children's Handwritten Mathematics Recognition"
+message: "If you use this software or the RealMath dataset, please cite the paper below."
+type: software
+version: 0.1.0
+repository-code: "https://github.com/valmirf/realmath"
+abstract: >-
+  Python package for Handwritten Mathematical Expression Recognition (HMER) on
+  children's handwriting collected from real school activities. Provides an
+  end-to-end pipeline of image preprocessing, YOLO-based detection of
+  mathematical regions, and transcription to LaTeX, with support for five
+  transcription architectures (SAM, SAN, CAN, BTTR, CoMER) and per-class
+  specialised models for horizontal expressions, vertical expressions and
+  isolated numbers.
+
+authors:
+  - family-names: "Camargo Silva"
+    given-names: "Nicholas"
+    affiliation: "Visual Computing Lab, Departamento de Computação, Universidade Federal Rural de Pernambuco (UFRPE), Brazil"
+  - family-names: "Souza"
+    given-names: "Everton da Silva"
+    affiliation: "Visual Computing Lab, Departamento de Computação, Universidade Federal Rural de Pernambuco (UFRPE), Brazil"
+  - family-names: "Cordeiro"
+    given-names: "Filipe R."
+    affiliation: "Visual Computing Lab, Departamento de Computação, Universidade Federal Rural de Pernambuco (UFRPE), Brazil"
+  - family-names: "Carvalho"
+    given-names: "Ruan"
+    affiliation: "Visual Computing Lab, Departamento de Computação, Universidade Federal Rural de Pernambuco (UFRPE), Brazil"
+  - family-names: "Chevtchenko"
+    given-names: "Sergio"
+    affiliation: "International Centre for Neuromorphic Systems (ICNS), Western Sydney University, Australia"
+  - family-names: "Rodrigues"
+    given-names: "Luiz"
+    affiliation: "Núcleo de Excelência em Tecnologias Sociais (NEES), Universidade Federal de Alagoas, Brazil"
+  - family-names: "Macario"
+    given-names: "Valmir"
+    affiliation: "Visual Computing Lab, Departamento de Computação, Universidade Federal Rural de Pernambuco (UFRPE), Brazil"
+
+keywords:
+  - handwritten mathematical expression recognition
+  - HMER
+  - object detection
+  - children's handwriting
+  - educational technology
+  - LaTeX transcription
+
+preferred-citation:
+  type: conference-paper
+  title: "RealMath: Reconhecimento de Escrita Matemática Manuscrita Infantil em Atividades Escolares Reais"
+  year: 2026
+  collection-title: "Conference on Graphics, Patterns and Images (SIBGRAPI)"
+  authors:
+    - family-names: "Camargo Silva"
+      given-names: "Nicholas"
+    - family-names: "Souza"
+      given-names: "Everton da Silva"
+    - family-names: "Cordeiro"
+      given-names: "Filipe R."
+    - family-names: "Carvalho"
+      given-names: "Ruan"
+    - family-names: "Chevtchenko"
+      given-names: "Sergio"
+    - family-names: "Rodrigues"
+      given-names: "Luiz"
+    - family-names: "Macario"
+      given-names: "Valmir"
+
+references:
+  - type: data
+    title: "RealMath - Detection Subset"
+    url: "https://www.kaggle.com/datasets/valmirmacario/realmath-detection-subset"
+    license: CC-BY-4.0
+    authors:
+      - name: "Visual Computing Lab, UFRPE"
+  - type: data
+    title: "RealMath - Transcription Subset"
+    url: "https://www.kaggle.com/datasets/valmirmacario/realmath-transcription-subset"
+    license: CC-BY-4.0
+    authors:
+      - name: "Visual Computing Lab, UFRPE"

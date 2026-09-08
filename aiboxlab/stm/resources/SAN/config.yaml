@@ -1,0 +1,57 @@
+attention:
+  attention_ch: 32
+  attention_dim: 512
+batch_size: 8
+checkpoint: ''
+checkpoint_dir: checkpoints
+data_augmentation: 5
+dataset_image_path_train: Datasets/optuna_alunos/train_600HME7K
+dataset_label_path_train: Datasets/optuna_alunos/train_600HME7K_labels.txt
+decoder:
+  cell: GRU
+  hidden_size: 128
+  input_size: 128
+  net: SAN_decoder
+densenet:
+  bottleneck: true
+  growthRate: 24
+  nDenseBlocks: 16
+  ratio: 16
+  reduction: 0.1
+  three_layers: true
+  use_dropout: true
+device: cuda
+dropout: true
+dropout_ratio: 0.5
+encoder:
+  input_channels: 1
+  net: DenseNet
+  out_channels: 426
+epoches: 500
+eps: 1e-6
+eval_image_path: .temp/SAN_0aa9be3c8bf321ceadc6b043b726583a/hybrid_data/image_val.pkl
+eval_label_path: .temp/SAN_0aa9be3c8bf321ceadc6b043b726583a/hybrid_data/label_val.pkl
+experiment: SAN
+finetune: false
+gradient: 100
+gradient_clip: true
+hybrid_tree:
+  threshold: 0.5
+image_channel: 1
+image_height: 200
+image_width: 200
+log_dir: logs
+lr: 1
+lr_decay: cosine
+optimizer: Adadelta
+optimizer_save: true
+params_str: train_dataset_id=2_model_type=SAN_decoder_input_size_san=128_batch_size_san=8_three_layers_san=True_nDenseBlocks_san=16_growthRate_san=24_reduction_san=0.1_bottleneck_san=True_use_dropout_san=True_attention_dim_san=512_attention_ch_san=32_data_augmentation_san=5
+relu: true
+resnet:
+  conv1_stride: 1
+train_image_path: .temp/SAN_0aa9be3c8bf321ceadc6b043b726583a/hybrid_data/image_train.pkl
+train_label_path: .temp/SAN_0aa9be3c8bf321ceadc6b043b726583a/hybrid_data/label_train.pkl
+use_label_mask: false
+weight_decay: 1e-4
+word_path: .temp/SAN_0aa9be3c8bf321ceadc6b043b726583a/hybrid_data/word.txt
+workers: 0

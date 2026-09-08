@@ -1,0 +1,65 @@
+attention:
+  attention_dim: 128
+  word_conv_kernel: 1
+attention_map_vis_path: vis/attention_map
+batch_size: 8
+beta: 0.9
+checkpoint_dir: checkpoints
+collate_fn: collate_fn
+counting_decoder:
+  in_channel: 684
+  out_channel: 21
+counting_map_vis_path: vis/counting_map
+data_augmentation: 10
+dataset_image_path_train: Datasets/optuna_alunos/train_400HME7K
+dataset_label_path_train: Datasets/optuna_alunos/train_400HME7K_labels.txt
+decoder:
+  cell: GRU
+  hidden_size: 64
+  input_size: 64
+  net: AttDecoder
+densenet:
+  bottleneck: false
+  growthRate: 24
+  nDenseBlocks: 16
+  ratio: 16
+  reduction: 0.5
+  use_dropout: true
+device: cuda
+dropout: true
+dropout_ratio: 0.5
+encoder:
+  input_channel: 1
+  out_channel: 684
+epochs: 500
+eps: 1e-6
+eval_image_path: ../bases-de-dados/base_hibrida/optuna_alunos/val_150.pkl
+eval_label_path: ../bases-de-dados/base_hibrida/optuna_alunos/val_labels.txt
+experiment: CAN
+finetune: false
+gradient: 100
+gradient_clip: true
+log_dir: logs
+lr: 1
+lr_decay: cosine
+max_step: 256
+optimizer: Adadelta
+optimizer_save: false
+params_str: train_dataset_id=1_model_type=CAN_decoder_input_size_can=64_nDenseBlocks_can=16_growthRate_can=24_reduction_can=0.5_bottleneck_can=False_attention_dim_can=128_data_augmentation_can=10
+relu: true
+save_start: 0
+step_decay: 5
+step_ratio: 10
+test_image_path: ../bases-de-dados/base_hibrida/optuna_alunos/test_150.pkl
+test_label_path: ../bases-de-dados/base_hibrida/optuna_alunos/test_labels.txt
+train_image_path: ../bases-de-dados/base_hibrida/optuna_alunos/train_400HME7K_150.pkl
+train_label_path: ../bases-de-dados/base_hibrida/optuna_alunos/train_400HME7K_labels.txt
+train_parts: 1
+use_label_mask: false
+valid_parts: 1
+valid_start: 0
+weight_decay: 1e-4
+whiten_type: None
+word_num: 21
+word_path: ../CAN/datasets/word_base_hibrida.txt
+workers: 0

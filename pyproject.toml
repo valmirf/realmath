@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aiboxlab-stm"
+version = "0.0.0"
+description = "HMER pipeline for children handwritten mathematics: detection of expression regions and transcription to LaTeX."
+readme = "README.md"
+classifiers = [
+    "Python :: 3.10",
+    "Python :: 3.11",
+]
+dependencies = [
+    "asyncio",
+    "python-dotenv",
+    "diskcache",
+    "minio",
+    "pyyaml",
+    "pydantic",
+    "ultralytics",
+    "einops",
+    "onnxruntime",
+    "pytorch_lightning",
+    "editdistance"
+]
+# dynamic = ["version"]
+
+[tool.setuptools]
+
+packages = ["aiboxlab.stm"]
+
+# [tool.setuptools.dynamic]
+# version = {attr = "aiboxlab.stm.__version__"}

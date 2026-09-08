@@ -1,0 +1,112 @@
+# 实验名称
+experiment: "can" # "ori_CAN_with_counting_predicted_class_info_in_full_crohme_with_ori_train_with_gpus1_bs8_lr1" # "ori_CAN_with_counting_predicted_class_info_in_full_crohme_with_gpus1_bs8_lr1" # "ori_CAN_with_counting_predicted_class_info_in_full_crohme_with_gpus1_bs8_lr1_ddp" # "ori_CAN_in_full_crohme"
+
+sim_loss:
+  type: l1
+  use_flag: True
+context_loss: True
+word_state_loss: True
+
+
+counting_decoder:
+  use_flag: True
+  in_channel: 684
+  out_channel: 18
+
+# 随机种子
+seed: 20211024
+
+# 训练参数
+epochs: 500
+batch_size: 8 # 8
+workers: 0 # 5
+train_parts: 1
+valid_parts: 1
+valid_start: 0 # 1000000000
+save_start: 0 # 220
+
+optimizer: Adadelta
+lr: 1 # 0.1
+lr_decay: cosine
+step_ratio: 10
+step_decay: 5
+eps: 1e-6
+weight_decay: 1e-4
+beta: 0.9
+
+# output_counting_feature: False
+# output_channel_attn_feature: False
+# counting_loss_ratio: 1
+
+dropout: True
+dropout_ratio: 0.5
+relu: True
+gradient: 100
+gradient_clip: True
+use_label_mask: False
+use_loc_mask: False
+
+# 训练数据
+train_image_path: '../bases-de-dados/base_hibrida/optuna_alunos/etapa3_horizontal_vertical/train_600HME7K_150.pkl'
+train_label_path: '../bases-de-dados/base_hibrida/optuna_alunos/etapa3_horizontal_vertical/train_600HME7K_labels.txt'
+eval_image_path: '../bases-de-dados/base_hibrida/optuna_alunos/val_150.pkl'
+eval_label_path: '../bases-de-dados/base_hibrida/optuna_alunos/val_labels.txt'
+
+# train_image_path: '../bases-de-dados/HME100K_sum_sub_7k/train_val_test_split/CAN_SAN_150/train_images_150.pkl'
+# train_label_path: '../bases-de-dados/HME100K_sum_sub_7k/train_val_test_split/train_labels.txt'
+# eval_image_path: '../bases-de-dados/HME100K_sum_sub_7k/train_val_test_split/CAN_SAN_150/val_images_150.pkl'
+# eval_label_path: '../bases-de-dados/HME100K_sum_sub_7k/train_val_test_split/val_labels.txt'
+
+16_eval_image_path: '/liuzhuang7/CROHME/16_test_images.pkl'
+16_eval_label_path: '/liuzhuang7/CROHME/16_test_labels.txt'
+19_eval_image_path: '/liuzhuang7/CROHME/19_test_images.pkl'
+19_eval_label_path: '/liuzhuang7/CROHME/19_test_labels.txt'
+
+matrix_path: 'datasets/symbol_statistic_600HME7K.pkl'
+# matrix_path: 'symbol_statistic_HME7K.pkl'
+
+word_path: 'datasets/word_base_hibrida_sam.txt'
+# word_path: '../CAN/datasets/word_hme7k.txt'
+# word_path: 'word_hme7k_sam.txt'
+
+data_process:
+  reverse_color: False
+  equal_range: False
+
+# collate_fn
+collate_fn: collate_fn
+
+densenet:
+  nDenseBlocks: 16
+  ratio: 16
+  growthRate: 16
+  reduction: 0.5
+  bottleneck: True
+  use_dropout: True
+
+encoder:
+  input_channel: 1
+  out_channel: 684
+
+decoder:
+  net: Decoder_v3
+  cell: 'GRU'
+  input_size: 64
+  hidden_size: 64
+  out_size: 64
+
+attention:
+  attention_dim: 256
+  word_conv_kernel: 1
+
+
+whiten_type: None
+max_step: 256
+
+optimizer_save: False
+finetune: False
+checkpoint_dir: 'checkpoints'
+checkpoint: 
+log_dir: 'logs_v2'
+
+data_augmentation: 5

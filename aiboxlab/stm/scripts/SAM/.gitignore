@@ -1,0 +1,14 @@
+.idea
+__pycache__
+checkpoints
+Checkpoints
+*.pth
+*.ckpt
+logs
+.DS_Store
+.vscode
+logs_v2
+logs
+heatmap
+184_checkpoints
+.ipynb_checkpoints

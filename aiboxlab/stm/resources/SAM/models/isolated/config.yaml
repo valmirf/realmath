@@ -1,0 +1,73 @@
+attention:
+  attention_dim: 512
+  word_conv_kernel: 1
+batch_size: 8
+beta: 0.9
+checkpoint_dir: Checkpoints/optimizer_SAM_base4/final_sem_teste
+collate_fn: collate_fn
+context_loss: true
+counting_decoder:
+  in_channel: 684
+  out_channel: 18
+  use_flag: true
+data_augmentation: 0
+data_process:
+  equal_range: false
+  reverse_color: false
+decoder:
+  cell: GRU
+  hidden_size: 256
+  input_size: 256
+  net: Decoder_v3
+  out_size: 256
+densenet:
+  bottleneck: true
+  growthRate: 24
+  nDenseBlocks: 16
+  ratio: 16
+  reduction: 0.5
+  use_dropout: true
+device: cuda
+dropout: true
+dropout_ratio: 0.5
+encoder:
+  input_channel: 1
+  out_channel: 684
+epochs: 500
+eps: 1e-6
+eval_image_path: ../bases-de-dados/base_hibrida/particao_final/sem_teste/val_150.pkl
+eval_label_path: ../bases-de-dados/base_hibrida/particao_final/sem_teste/val_labels.txt
+experiment: can
+finetune: false
+gradient: 100
+gradient_clip: true
+log_dir: logs
+lr: 1
+lr_decay: cosine
+matrix_path: datasets/symbol_statistic_final_sem_teste.pkl
+max_step: 256
+optimizer: Adadelta
+optimizer_save: false
+params_str: hme7k=600_hme100k=600_decoder_size=256_sim_loss_type=l2_nDenseBlocks=16_growthRate=24_reduction=0.5_bottleneck=True_attention_dim=512
+relu: true
+save_start: 0
+sim_loss:
+  type: l2
+  use_flag: true
+step_decay: 5
+step_ratio: 10
+test_image_path: ../bases-de-dados/base_hibrida/particao_final/sem_teste/val_150.pkl
+test_label_path: ../bases-de-dados/base_hibrida/particao_final/sem_teste/val_labels.txt
+train_image_path: ../bases-de-dados/base_hibrida/particao_final/sem_teste/train_150.pkl
+train_label_path: ../bases-de-dados/base_hibrida/particao_final/sem_teste/train.txt
+train_parts: 1
+use_label_mask: false
+use_loc_mask: false
+valid_parts: 1
+valid_start: 0
+weight_decay: 1e-4
+whiten_type: None
+word_num: 18
+word_path: datasets/word_base_hibrida_sam.txt
+word_state_loss: true
+workers: 0
