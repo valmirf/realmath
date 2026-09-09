@@ -35,7 +35,7 @@ reader = Pipeline(
     # SingleTranscriptor(BTTR_MODEL_INFOS, debug = True) # transcribes text using a single model specialized in isolated equations
 )
 
-images_paths = ['./image.jpg', './image2.png']
+images_paths = ['./image.png', './image2.png']
 images = [cv2.imread(images_path) for images_path in images_paths]
 results = reader(images)
 print(results)
