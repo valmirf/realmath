@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "RealMath: Children's Handwritten Mathematics Recognition"
-message: "If you use this software or the RealMath dataset, please cite the paper below."
+message: "If you use this software or the RealMath dataset, please cite the article below."
 type: software
 version: 0.1.0
 repository-code: "https://github.com/valmirf/realmath"
@@ -45,23 +45,26 @@ keywords:
   - LaTeX transcription
 
 preferred-citation:
-  type: conference-paper
-  title: "RealMath: Reconhecimento de Escrita Matemática Manuscrita Infantil em Atividades Escolares Reais"
-  year: 2026
-  collection-title: "Conference on Graphics, Patterns and Images (SIBGRAPI)"
+  type: article
+  title: "Identifying Skill Gaps in Primary School Arithmetic through Error Analysis of Handwritten Worksheets"
+  journal: "Journal of Learning Analytics"
+  year: 2027
+  status: in-press
+  notes: "Full research paper, 17th International Conference on Learning Analytics and Knowledge (LAK27), published in the LAK27 Proceedings special edition of the Journal of Learning Analytics."
   authors:
     - family-names: "Camargo Silva"
-      given-names: "Nicholas"
+      given-names: "Nícholas"
+    - family-names: "Santos"
+      given-names: "Katisshaline Fazane"
+      name-particle: "dos"
     - family-names: "Souza"
       given-names: "Everton da Silva"
     - family-names: "Cordeiro"
-      given-names: "Filipe R."
+      given-names: "Filipe Rolim"
     - family-names: "Carvalho"
-      given-names: "Ruan"
+      given-names: "Ruan Vasconcelos Bezerra"
     - family-names: "Chevtchenko"
       given-names: "Sergio"
-    - family-names: "Rodrigues"
-      given-names: "Luiz"
     - family-names: "Macario"
       given-names: "Valmir"
 

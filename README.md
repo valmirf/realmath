@@ -126,7 +126,7 @@ See `CITATION.cff`. If you use this software or the dataset, please cite the pap
 
 ## Licence
 
-**This repository is not MIT-licensed.** It embeds third-party model implementations under several licences, and `aiboxlab/stm/model_loader/loadSAM.py` imports code distributed under **GPL-3.0**. See `THIRD_PARTY_NOTICES.md` for the full inventory before redistributing or building on this code.
+This repository is distributed under the **GNU General Public License v3.0** (see `LICENSE`). It embeds third-party model implementations under several licences, and `aiboxlab/stm/model_loader/loadSAM.py` imports code distributed under **GPL-3.0**. See `THIRD_PARTY_NOTICES.md` for the full inventory before redistributing or building on this code.
 
 ## Ethics and funding
 
